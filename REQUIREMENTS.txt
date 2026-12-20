@@ -1,0 +1,5 @@
+REQUIREMENTS
+numpy
+pandas
+matplotlib
+scikit-learn
